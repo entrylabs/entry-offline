@@ -2261,7 +2261,7 @@
         "practical_course_tooltip": "모든 기능을 이용하기 위해서는<br/>기본형을 선택해 주세요.",
         "name_already_exists": "이름이 중복 되었습니다.",
         "enter_the_name": "이름을 입력하여 주세요.",
-        "object_not_exist_error": "오브젝트가 존재하지 않습니다. 오브젝트를 추가한 후 시도해주세요.",
+        "object_not_exist_error": "오브젝트가 없습니다. 오브젝트를 추가한 후 시도해 주세요.",
         "project_length_error": "작품/강의명은 띄어쓰기 포함 45자까지 입력할 수 있습니다.",
         "workspace_tutorial_popup_desc": "<span class='practical_cource_title'>작품 만들기</span>는<br />창의적인 작품을 만들 수 있도록<br /> 다양한 블록과 기능을 제공합니다.",
         "start_guide_tutorial": "만들기 이용 안내",
