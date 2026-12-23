@@ -30,7 +30,6 @@
     "author": "entrylabs",
     "license": "MIT",
     "dependencies": {
-        "@babel/core": "^7.20.7",
         "@electron/remote": "^2.0.8",
         "@entrylabs/modal": "^1.2.7",
         "@ffmpeg-installer/ffmpeg": "^1.1.0",
