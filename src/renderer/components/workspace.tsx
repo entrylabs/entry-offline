@@ -439,6 +439,14 @@ class Workspace extends Component<IProps> {
     };
 
     handleSaveAction = async (key: string) => {
+        // 오브젝트가 없으면 Entry.exportProject 가 false 를 반환해 저장할 수 없으므로 이유를 안내한다.
+        if (!Entry.container.getAllObjects().length) {
+            EntryModalHelper.getAlertModal(
+                RendererUtils.getLang('Workspace.object_not_exist_error')
+            );
+            return;
+        }
+
         const { persist } = this.props;
         const { mode } = persist;
         const projectName = this._getProjectName();
@@ -634,7 +642,9 @@ class Workspace extends Component<IProps> {
     };
 
     reloadProject = async () => {
-        const project = Entry.exportProject();
+        // 오브젝트가 없으면 exportProject 가 false 를 반환하므로, 반환값 대신 넘긴 객체에 채워진 값을 쓴다.
+        const project: any = {};
+        Entry.exportProject(project);
         project.name = this._getProjectName();
         await this.loadProject(project);
     };

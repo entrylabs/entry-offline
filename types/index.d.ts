@@ -343,7 +343,7 @@ declare class Entry {
     static addEventListener: (event: string, listener: (...args: any[]) => void) => void;
     static dispatchEvent: (event: string, ...args: any[]) => void;
     static getMainWS: () => IEntry.Workspace;
-    static exportProject: () => any;
+    static exportProject: (project?: any) => any;
     static clearProject: () => void;
     static loadProject: (project: IEntry.Project) => void;
     static disposeContainer: () => void;
