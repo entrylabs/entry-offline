@@ -134,5 +134,16 @@
         "webpack": "^4.41.3",
         "webpack-cli": "^3.3.10",
         "webpack-merge": "^4.2.2"
+    },
+    "resolutions": {
+        "**/axios/follow-redirects": "^1.16.0",
+        "**/mocha/js-yaml": "^3.15.2",
+        "**/dir-compare/minimatch": "^3.1.4",
+        "**/mocha/minimatch": "^3.1.4",
+        "**/@tensorflow/tfjs-core/node-fetch": "^2.6.7",
+        "**/@tensorflow/tfjs-data/node-fetch": "^2.6.7",
+        "**/engine.io-client/ws": "^7.5.14",
+        "**/engine.io/ws": "^7.5.14",
+        "**/mocha/debug": "^3.2.7"
     }
 }
