@@ -37,7 +37,7 @@
         "@ffprobe-installer/ffprobe": "^2.1.2",
         "@types/fluent-ffmpeg": "^2.1.24",
         "async-csv": "^2.1.3",
-        "axios": "^0.19.2",
+        "axios": "^0.36.0",
         "cross-spawn": "^7.0.3",
         "entry-hw": "git+https://github.com/entrylabs/entry-hw.git#dist/v1.9.78",
         "entry-js": "git+https://github.com/entrylabs/entryjs.git#dist/offline_v2.1.37",
